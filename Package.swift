@@ -6,34 +6,14 @@ let package = Package(
     platforms: [
         .iOS(.v12)
     ],
-    dependencies: [
-        .package(
-            url: "https://github.com/Tencent-RTC/Professional_SwiftPM.git",
-            exact: "13.7.21978"
-        )
-    ],
     products: [
-        .library(
-            name: "VHPublish_SPM",
-            targets: ["VHPublishWrapper"]
-        )
+        .library(name: "VHPublish_SPM",targets:["VHLSSV2"])
     ],
     targets: [
         .binaryTarget(
             name: "VHLSSV2",
-            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.3/VHLSSV2.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.4/VHLSSV2.xcframework.zip",
             checksum: "ba91ef54ca5195c1b1b54c821c5c13ec4f0c6cbe7eef2b4a68cd04e6cea13800"
-        ),
-        .target(
-            name: "VHPublishWrapper",
-            dependencies: [
-                "VHLSSV2",
-                .product(
-                    name: "Professional_SwiftPM",
-                    package: "Professional_SwiftPM"
-                )
-            ],
-            path: "Sources/VHPublishWrapper"
         )
     ]
 )

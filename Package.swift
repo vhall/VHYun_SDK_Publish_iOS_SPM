@@ -1,4 +1,4 @@
-// swift-tools-version:5.9
+// swift-tools-version:6.0
 import PackageDescription
 
 let package = Package(
@@ -21,7 +21,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHLSSV2",
-            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.9/VHLSSV2.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.10/VHLSSV2.xcframework.zip",
             checksum: "cfb0f11a446d439d4c9ba8c627c75a0c3f3201e0ba2222350b074a42f83d48c2"
         ),
         .target(
@@ -32,7 +32,8 @@ let package = Package(
                     name: "Professional_SwiftPM",
                     package: "Professional_SwiftPM"
                 )
-            ]
+            ],
+            path: "Sources/VHPublishWrapper"
         )
     ]
 )

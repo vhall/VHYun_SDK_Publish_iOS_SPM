@@ -21,16 +21,17 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VHLSSV2",
-            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.2/VHLSSV2.xcframework.zip",
+            url: "https://github.com/vhall/VHYun_SDK_Publish_iOS_SPM/releases/download/3.3.3/VHLSSV2.xcframework.zip",
             checksum: "ba91ef54ca5195c1b1b54c821c5c13ec4f0c6cbe7eef2b4a68cd04e6cea13800"
         ),
         .target(
             name: "VHPublishWrapper",
             dependencies: [
                 "VHLSSV2",
-                .product(name: "TXLiteAVSDK_Professional", package: "Professional_SwiftPM"),
-                .product(name: "TXFFmpeg", package: "Professional_SwiftPM"),
-                .product(name: "TXSoundTouch", package: "Professional_SwiftPM")
+                .product(
+                    name: "Professional_SwiftPM",
+                    package: "Professional_SwiftPM"
+                )
             ],
             path: "Sources/VHPublishWrapper"
         )
